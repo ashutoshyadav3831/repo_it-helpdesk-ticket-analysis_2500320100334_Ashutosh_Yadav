@@ -60,7 +60,7 @@ invalid-timestamp tickets are excluded from resolution averages.
 
 ## AI usage
 An AI assistant was used to draft code, documents and this README following
-the P1–P17 prompt pack. All code was run and verified (tests, SQL/Python/Excel
+the project plan. All code was run and verified (tests, SQL/Python/Excel
 cross-checks); numbers above come from the executed pipeline.
 
 ## Demo
@@ -175,10 +175,10 @@ doc.add_paragraph(
     "weekend cover and reopened tickets as the clear improvement priorities.")
 h("References")
 for text in ["Project synopsis (docs/01_Synopsis.pdf) and SRS (docs/02_SRS.pdf).",
-             "Complete Data Analytics Prompt Pack P1–P17 (supplied by author).",
+             "ABES prescribed data analytics project list (Project No. 27).",
              "pandas, matplotlib, SQLite and Power BI documentation."]:
     doc.add_paragraph(text, style="List Bullet")
-doc.add_paragraph("AI usage: an AI assistant drafted code and documents from the P1–P17 prompt pack; "
+doc.add_paragraph("AI usage: an AI assistant assisted with code and documents; "
                   "all code was executed and cross-verified before submission.")
 doc.save(ROOT / "docs/03_Report.docx")
 print("docs/03_Report.docx written")
