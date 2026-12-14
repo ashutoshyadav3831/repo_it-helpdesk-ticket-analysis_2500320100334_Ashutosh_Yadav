@@ -1,0 +1,11 @@
+test,result
+No duplicate ticket_id,PASS
+No missing required fields,PASS
+Priority values valid,PASS
+Resolution hours >= 0 where present,PASS
+Satisfaction within 1-5,PASS
+Valid timestamps >= 99% of closed,PASS
+Python total = SQL total,PASS
+Python avg resolution = SQL avg,PASS
+Python SLA breach % = SQL breach %,PASS
+Every fact row has matching dimension row,PASS
