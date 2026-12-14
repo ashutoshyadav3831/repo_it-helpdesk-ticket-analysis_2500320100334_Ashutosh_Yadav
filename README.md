@@ -52,7 +52,7 @@ docs/            P1 problem, 01_Synopsis, 02_SRS, Data_Dictionary.xlsx,
                  03_Report (docx/pdf), insights + data-quality reports
 excel/           IT_HelpDesk_Workbook.xlsx + Excel route guide (P14)
 notebook/        Analysis.ipynb (P10)
-powerbi/         PowerBI_Model_P12.md, PowerBI_Report_P13.md
+powerbi/         IT_HelpDesk_Dashboard.pbix, PowerBI_Model_P12.md, PowerBI_Report_P13.md
 reports/         kpis.json, data_quality_log.csv, sql_results/, test_results.csv
 sql/             schema.sql, queries.sql (executed) + oracle_*.sql
 src/             01_generate_data.py … 06_build_report.py
@@ -87,8 +87,9 @@ build the `.pbix`. Excel: open `excel/IT_HelpDesk_Workbook.xlsx`.
   diagram, Python cleaning script + notebook, SQL DDL/queries/views
   (SQLite executed, Oracle versions in `sql/oracle_*.sql`), Power BI guide
   with slicers/drill-through, data-quality report, insights summary, README.
-- ⏳ Still to add: Power BI `.pbix` (built in Power BI Desktop from the
-  guide) and demo video link.
+- ✅ Power BI dashboard: `powerbi/IT_HelpDesk_Dashboard.pbix` (3 pages:
+  Overview, Category and Team, Trends and Quality).
+- ⏳ Still to add: demo video link.
 
 ## Data source & assumptions
 
