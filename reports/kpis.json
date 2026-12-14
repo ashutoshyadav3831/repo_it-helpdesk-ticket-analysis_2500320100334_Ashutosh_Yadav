@@ -1,0 +1,133 @@
+{
+  "total_tickets": 12000,
+  "closed_tickets": 11059,
+  "open_backlog": 902,
+  "avg_resolution_hours": 28.15,
+  "median_resolution_hours": 17.15,
+  "sla_breach_pct": 27.2,
+  "sla_breaches": 3008,
+  "reopen_rate_pct": 10.17,
+  "weekend_tickets": 1451,
+  "avg_satisfaction": 4.27,
+  "valid_timestamp_pct_closed": 99.65,
+  "top3_breach_categories": [
+    {
+      "category": "Network",
+      "tickets": 2015,
+      "breaches": 958.0,
+      "breach_pct": 47.54,
+      "avg_hours": 38.86
+    },
+    {
+      "category": "Hardware",
+      "tickets": 2438,
+      "breaches": 723.0,
+      "breach_pct": 29.66,
+      "avg_hours": 29.57
+    },
+    {
+      "category": "Software",
+      "tickets": 2682,
+      "breaches": 497.0,
+      "breach_pct": 18.53,
+      "avg_hours": 23.29
+    }
+  ],
+  "top3_breach_teams": [
+    {
+      "team": "Network Team",
+      "tickets": 2013,
+      "breaches": 958.0,
+      "breach_pct": 47.59
+    },
+    {
+      "team": "Hardware Team",
+      "tickets": 2986,
+      "breaches": 829.0,
+      "breach_pct": 27.76
+    },
+    {
+      "team": "L2 Support",
+      "tickets": 2677,
+      "breaches": 497.0,
+      "breach_pct": 18.57
+    }
+  ],
+  "by_priority": [
+    {
+      "priority": "Critical",
+      "tickets": 912,
+      "breach_pct": 25.22,
+      "avg_hours": 3.22
+    },
+    {
+      "priority": "High",
+      "tickets": 2205,
+      "breach_pct": 28.57,
+      "avg_hours": 7.18
+    },
+    {
+      "priority": "Low",
+      "tickets": 3303,
+      "breach_pct": 26.52,
+      "avg_hours": 59.84
+    },
+    {
+      "priority": "Medium",
+      "tickets": 4639,
+      "breach_pct": 27.42,
+      "avg_hours": 20.46
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Network",
+      "tickets": 2015,
+      "breaches": 958.0,
+      "breach_pct": 47.54,
+      "avg_hours": 38.86
+    },
+    {
+      "category": "Hardware",
+      "tickets": 2438,
+      "breaches": 723.0,
+      "breach_pct": 29.66,
+      "avg_hours": 29.57
+    },
+    {
+      "category": "Software",
+      "tickets": 2682,
+      "breaches": 497.0,
+      "breach_pct": 18.53,
+      "avg_hours": 23.29
+    },
+    {
+      "category": "Security",
+      "tickets": 742,
+      "breaches": 297.0,
+      "breach_pct": 40.03,
+      "avg_hours": 36.2
+    },
+    {
+      "category": "Access/Account",
+      "tickets": 1742,
+      "breaches": 288.0,
+      "breach_pct": 16.53,
+      "avg_hours": 22.82
+    },
+    {
+      "category": "Email",
+      "tickets": 884,
+      "breaches": 138.0,
+      "breach_pct": 15.61,
+      "avg_hours": 21.45
+    },
+    {
+      "category": "Printer",
+      "tickets": 556,
+      "breaches": 107.0,
+      "breach_pct": 19.24,
+      "avg_hours": 23.22
+    }
+  ]
+}
