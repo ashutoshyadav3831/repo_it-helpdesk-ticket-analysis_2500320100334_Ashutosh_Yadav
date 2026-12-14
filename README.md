@@ -5,7 +5,7 @@ breach patterns and operational insights.
 
 By **Ashutosh Yadav** (Roll no. 2500320100334) · B.Tech 2nd Year, Data Analytics
 · Prescribed project **No. 27 — IT Help-Desk Ticket Analysis** (Operations, IT
-and supply chain), built following the P1–P17 prompt pack.
+and supply chain).
 
 ## Problem
 
@@ -104,9 +104,8 @@ silently dropped.
 
 ## AI usage
 
-An AI assistant was used to draft code, documents and this README following
-the P1–P17 prompt pack (`docs/P1_to_P17_outputs.md` maps every prompt to its
-output file). All code was run and verified — pipeline tests and
+An AI assistant was used to assist with code, documents and this README
+(`docs/outputs_index.md` maps every project phase to its output file). All code was run and verified — pipeline tests and
 Python/SQL/Excel cross-checks — and every number above comes from the
 executed pipeline, not from the AI's imagination.
 
