@@ -1,0 +1,16 @@
+# Project settings (documented values used by the pipeline)
+project: IT Help-Desk Ticket Analysis
+dataset: synthetic, calendar year 2025
+random_seed: 42
+total_tickets: 12000
+sla_target_hours:
+  Critical: 4
+  High: 8
+  Medium: 24
+  Low: 72
+sla_measurement: calendar hours (weekends count)
+paths:
+  raw: data/raw/tickets_raw.csv
+  clean: data/clean/tickets_clean.csv
+  database: data/helpdesk.db
+  kpis: reports/kpis.json
